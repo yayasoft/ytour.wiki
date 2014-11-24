@@ -18,6 +18,19 @@
 * Don’t put blank lines at the begin block and end block
 * Don't commit commented lines – clean up your code before committing
 
+## Directory layout
+* Modules
+    * ModuleName
+        * JS
+            * Controllers
+            * Directives
+            * Filters
+            * Services
+            * Consts
+        * Templates
+            * Partials
+        * CSS
+            * Images
 
 ## Client side CSS:
 * Class names should always start with lower case (don't use snake case for CSS class names
