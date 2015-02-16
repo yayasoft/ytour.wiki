@@ -24,11 +24,11 @@
 7. Opened _cmd.exe_(location in YTourWeb directory) and write: `grunt extract`. Grunt will be search in html files directive _translate_ and add finding word in _template.pot_.
 
 8. Open _he_IL.po_ file in "Languages/po" directory with program _Poedit_.
-   In _Poedit _go to menu "_Catalog->Update from POT file..._" in opened dialog choose "_template.pot_" file from "Languages/po" directory.
-   In _Poedit _will be added your word in _Source text_ section. Add translate for new word and click _save button_.
+   In _Poedit_ go to menu "_Catalog->Update from POT file..._" in opened dialog choose "_template.pot_" file from "Languages/po" directory.
+   In _Poedit_ will be added your word in _Source text_ section. Add translate for new word and click _save button_.
 9. Opened _cmd.exe_(location in YTourWeb directory) and write: `grunt compile`. Grunt will be compiling file "_he_IL.po_" to _translate.js_ file in "Languages/js" directory.
 
-10. Start YTour project and go to the html template. Change language from English to Hebrew and you will be see translated by your English word.
+10. Start YTour project and go to the changed html template. Change language from English to Hebrew and you will be see translated by your English word.
 
 References: 
   angular-gettext: https://angular-gettext.rocketeer.be,
