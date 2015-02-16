@@ -30,10 +30,10 @@
 
 10. Start YTour project and go to the changed html template. Change language from English to Hebrew and you will be see translated by your English word.
 
-References: 
-  angular-gettext: https://angular-gettext.rocketeer.be,
-  how use *_translate_* directive find in https://angular-gettext.rocketeer.be/dev-guide/annotate/.
-  Grunt: http://gruntjs.com/getting-started#installing-the-cli
+**References:**
+  * angular-gettext: https://angular-gettext.rocketeer.be,
+  * how use *_translate_* directive find in https://angular-gettext.rocketeer.be/dev-guide/annotate/.
+  * Grunt: http://gruntjs.com/getting-started#installing-the-cli
 
 	
 	
