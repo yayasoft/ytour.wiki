@@ -9,7 +9,7 @@
 3. Install _Grunt_. Open _cmd.exe_ write command: `npm install -g grunt-cli`
 	_// -g is installed Grunt as global in Windows_
 4. In _Windows explorer_ go to project _YTourWeb_ in your local system("\YTourDev\YTour\YTourWeb").
-   Open _cmd.exe_ in YTourWeb directory(for open cmd.exe windows explorer need in path write cmd). 
+   Open _cmd.exe_ in YTourWeb directory(for open _cmd.exe_ in windows explorer need in path write cmd). 
    Write command in cmd: `npm install --save-dev`
    _// will be installed grunt-angular-gettext plugin in node_modules._ **(Warning: this folder "node_modules" please not include in YTour project!!!);**
 5. Install _Poedit_. You can download this program from http://poedit.net/download.
