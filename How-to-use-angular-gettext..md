@@ -17,7 +17,7 @@
    In "_Languages_" folder we have two folder "_js_" and "_po_". 
 		In "_js_" folder we have _translate.js_ file. This file have translated results after compile _.*po_ files.
    In "_po_" folder we have _template.pot_ and _he_IL.po_. 
-		The template.pot have extracted words from _.*html_ templates who has directive(attribute) translate;
+		The _template.pot_ have extracted words from _.*html_ templates who has directive(attribute) _translate_;
 		The _he_IL.po_ file has translated words from file _template.pot_.
 6. Open some _*.html_ file in project YTour. Find some Hebrew word and change this Hebrew word to English(_basic language is English_).
 	And add in _dom element_ who has Hebrew world directive "_translate_". Save html file.
