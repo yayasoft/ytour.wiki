@@ -20,7 +20,7 @@
 		The _template.pot_ have extracted words from _.*html_ templates who has directive(attribute) _translate_;
 		The _he_IL.po_ file has translated words from file _template.pot_.
 6. Open some _*.html_ file in project YTour. Find some Hebrew word and change this Hebrew word to English(_basic language is English_).
-	And add in _dom element_ who has Hebrew world directive "_translate_". Save html file.
+	And add in _dom element_ who has Hebrew world directive "_translate_". Save html file. Example: `<div class="filterTitle" translate>Reference</div>`
 7. Opened _cmd.exe_(location in YTourWeb directory) and write: `grunt extract`. Grunt will be search in html files directive _translate_ and add finding word in _template.pot_.
 
 8. Open _he_IL.po_ file in "Languages/po" directory with program _Poedit_.
