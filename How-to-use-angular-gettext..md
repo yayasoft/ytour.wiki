@@ -11,7 +11,7 @@
 4. In _Windows explorer_ go to project _YTourWeb_ in your local system("\YTourDev\YTour\YTourWeb").
    Open _cmd.exe_ in YTourWeb directory(for open _cmd.exe_ in windows explorer need in path write cmd). 
    Write command in cmd: `npm install --save-dev`
-   _// will be installed grunt-angular-gettext plugin (and other dependencies defined in currentFolder\package.json) in node_modules._ **(Warning: this folder "node_modules" please not include in YTour project!!!);**
+   _// will be installed grunt-angular-gettext plugin (and other dependencies defined in currentFolder\package.json) into node_modules._ **(Warning: this folder "node_modules" please not include in YTour project!!!);**
 5. Install _Poedit_. You can download this program from http://poedit.net/download.
    In YTourWeb directory we have config Grunt tasks file "_GruntFile.js_" and folder "_Languages_".
    In "_Languages_" folder we have two folder "_js_" and "_po_". 
