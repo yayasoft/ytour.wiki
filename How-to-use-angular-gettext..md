@@ -30,8 +30,7 @@
 
 10. Start YTour project and go to the changed html template. Change language from English to Hebrew and you will be see translated by your English words.
 
-------------As for .js
-11. It is possible to use translation function in JS like this:
+11. As for .js files, it is possible to use translation function in JS like this:
 gettextCatalog.getString("Some text"); [set dependencies to gettextCatalog]
 But note that the text "Some text" must be in .po file and so must be wherever in .htmls with directive "translate". And also note that this translation will not be affected by next language changing.
 
