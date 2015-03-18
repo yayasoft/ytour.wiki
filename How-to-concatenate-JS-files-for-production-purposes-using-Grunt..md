@@ -11,26 +11,48 @@ The example have much connection to Ytour project, but algorithm is same for any
    Write command in cmd: `npm install --save-dev`. This will install all dependencies described in "YTourWeb\package.json". If it is absent run those commands: `npm install grunt --save-dev`, `npm install grunt-contrib-concat --save-dev`
    _// will be installed grunt-contrib-concat plugin._ **(Warning: this folder "node_modules" please not include in YTour project!!!);**
 5. Open file Gruntfile.js in text editor. It have sections like this:
+
+   
                 concat: {
+
 			options: {
+
 			  separator: ';//\n',
+
 			},
+
 		  foreign_js: {
+
 			src: [
+
 				"Scripts/jquery-2.0.0.js",
+
 				"Scripts/jquery-ui-1.10.3.custom.js",
+
 				...
+
 				"Scripts/angular-gettext.min.js",
+
 			],
+
 			dest: 'Javascript/all_foreign_js.js'
+
 		  },
+
 		  our_js: {
+
 			src: [
+
 				'JavaScript/Modules/mainModule.js',
+
                                     ...
+
                 		'Javascript/Filters/**/*.js',
+
 			],
+
 			dest: 'Javascript/all_our_js.js',
+
 		  },
 		  
 		},
