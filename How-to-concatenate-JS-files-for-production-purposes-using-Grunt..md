@@ -13,27 +13,27 @@ The example have much connection to Ytour project, but algorithm is same for any
 5. Open file Gruntfile.js in text editor. It have sections like this:
    
    concat: {
-		options: {
-		  separator: ';//\n',
-		},
-		foreign_js: {
-			src: [
-				"Scripts/jquery-2.0.0.js",
-				"Scripts/jquery-ui-1.10.3.custom.js",
-				...
-				"Scripts/angular-gettext.min.js",
-			],
-			dest: 'Javascript/all_foreign_js.js'
-		},
-		our_js: {
-			src: [
-				'JavaScript/Modules/mainModule.js',
-                                    ...
-                		'Javascript/Filters/**/*.js',
-			],
-			dest: 'Javascript/all_our_js.js',
-		},
-	},
+   		options: {
+   		  separator: ';//\n',
+   		},
+   		foreign_js: {
+   			src: [
+   				"Scripts/jquery-2.0.0.js",
+   				"Scripts/jquery-ui-1.10.3.custom.js",
+   				...
+   				"Scripts/angular-gettext.min.js",
+   			],
+   			dest: 'Javascript/all_foreign_js.js'
+   		},
+   		our_js: {
+   			src: [
+   				'JavaScript/Modules/mainModule.js',
+                                       ...
+                   		'Javascript/Filters/**/*.js',
+	   		],
+   			dest: 'Javascript/all_our_js.js',
+   		},
+   	},
 
 It describes source files list to perform and destination files to create.
 6. Now you have to check if all files you need are listed within source groups above.
