@@ -54,10 +54,8 @@ The example have much connection to Ytour project, but algorithm is same for any
 
    		},
 
-   	},
-
-It describes source files list to perform and destination files to create.
-
+   	}, 
+6. It describes source files list to perform and destination files to create.
 6. Now you have to check if all files you need are listed within source groups above.
 7. Correct this lists if need.
 8. Run command `grunt concat`.
