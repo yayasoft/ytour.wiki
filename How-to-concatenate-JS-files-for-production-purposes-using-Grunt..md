@@ -11,7 +11,7 @@ The example have much connection to Ytour project, but algorithm is same for any
    Write command in cmd: `npm install --save-dev`. This will install all dependencies described in "YTourWeb\package.json". If it is absent run those commands: `npm install grunt --save-dev`, `npm install grunt-contrib-concat --save-dev`
    _// will be installed grunt-contrib-concat plugin._ **(Warning: this folder "node_modules" please not include in YTour project!!!);**
 5. Open file Gruntfile.js in text editor. It have sections like this:
-`            concat: {
+                concat: {
 			options: {
 			  separator: ';//\n',
 			},
@@ -34,7 +34,7 @@ The example have much connection to Ytour project, but algorithm is same for any
 		  },
 		  
 		},
-`
+
 It describes source files list to perform and destination files to create.
 6. Now you have to check if all files you need are listed within source groups above.
 7. Correct this lists if need.
