@@ -59,8 +59,8 @@ The example have much connection to Ytour project, but algorithm is same for any
 6. Now you have to check if all files you need are listed within source groups above.
 7. Correct this lists if need.
 8. Run command `grunt concat`.
-9. Check if created two files `Javascript/all_our_js.js` and `Javascript/all_foreign_js.js`.
-10. Now you can change starting layout file name inside `Views\_ViewStart.cshtml` from '_LayoutPage.cshtml to _LayoutPage_Production.cshtml'. In this file BundleConfig settings changed for all_..._js.js files.
+9. Check if created two files `Javascript/ytour.debug.js` and `Javascript/dependencies.debug.js`.
+10. Now you can change starting layout file name inside `Views\_ViewStart.cshtml` from '_LayoutPage.cshtml to _LayoutPage_Production.cshtml'. In this file BundleConfig settings changed for ytour.debug.js and dependencies.debug.js files.
 11. Run application and check if everything is OK. 
 12. That's all folks.
 
