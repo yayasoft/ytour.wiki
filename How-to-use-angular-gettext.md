@@ -32,11 +32,12 @@
 
 11. As for .js files, it is possible to use translation function in JS like this:
 gettextCatalog.getString("Some text"); [set dependencies to gettextCatalog]
-But note that the text "Some text" must be in .po file and so must be wherever in .htmls with directive "translate". And also note that this translation will not be affected by next language changing.
+
 
 **References:**
   * angular-gettext: https://angular-gettext.rocketeer.be
   * how use *_translate_* directive find in https://angular-gettext.rocketeer.be/dev-guide/annotate/
+  * annotate for js files: https://angular-gettext.rocketeer.be/dev-guide/annotate-js/
   * Grunt: http://gruntjs.com/getting-started#installing-the-cli
 
 	
