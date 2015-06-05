@@ -27,6 +27,7 @@
    In _Poedit_ go to menu "_Catalog->Update from POT file..._" in opened dialog choose "_template.pot_" file from "Languages/po" directory.
    In _Poedit_ will be added your new words in _Source text_ section. Add translation for new words then put comment and click _save button_.
    **Attention**: If translation putted automatically by Poedit, you should uncheck Fuzzy button. Only after that translations will appear in _translate.js_.
+   **Double keys**: Poedit does not let duplicated keys in _*.po_ files. Duplicated keys could appear after incorrect merging from repository. In this case Poedit shows double lines in red color, and you should open _*.po_ files in text editor and delete those keys manually.
 9. Opened _cmd.exe_(location in YTourWeb directory) and write: `grunt compile`. Grunt will be compiling file "_he_IL.po_" to _translate.js_ file in "Languages/js" directory.
 
 10. Start YTour project and go to the changed html template. Change language from English to Hebrew and you will be see translated by your English words.
