@@ -1,7 +1,7 @@
 # Angular-gettext is super-simple translation support for Angular.JS
 
 
-**Steps by using angular-gettext for translate.**
+**Steps to use angular-gettext for translation.**
 
 0. Needs _Windows_ and connect to internet.
 1. Install _Node.js_ for Windows if not installed. Download from http://nodejs.org/download/.
